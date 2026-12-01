@@ -15,7 +15,7 @@
 <br />
 
 <p align="center">
-    <a href="https://dev-event.vercel.app/events">
+    <a href="https://devevent.app/events">
       <img src="https://github.com/brave-people/dev-event/blob/master/static/display_banner/web.png?raw=true" width="15.5%" />
     </a>
     <a href="https://play.google.com/store/apps/details?id=com.bravepeople.devevent.android.app">
