@@ -272,6 +272,10 @@
   - 분류: `온라인`, `무료`, `대회`, `AI`
   - 주최: 국토안전관리원
   - 접수: 11. 23(월) ~ 12. 10(목) 23:59
+- __[Supabase Builder Day: Seoul](https://luma.com/supabase-builder-day-seoul)__
+  - 분류: `오프라인(서울 강남구)`, `무료`, `대회`, `AI`
+  - 주최: Supabase / Dev Korea
+  - 접수: 11. 23(월) ~ 12. 10(목)
 - __[Capture, Explain, Defend — AI Cybersecurity Hackathon](https://luma.com/aisecurityseoul)__
   - 분류: `오프라인(서울)`, `무료`, `대회`, `AI`
   - 주최: AI Builders · GMI Cloud · F5 · NVIDIA
