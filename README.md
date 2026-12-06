@@ -280,6 +280,10 @@
   - 분류: `온라인`, `유료`, `교육`, `AI`
   - 주최: 모두의연구소 (아이펠)
   - 접수: 10. 26(월) ~ 12. 13(일) 23:30
+- __[Starlight Arena: AI 에이전트 레드팀 대회 (총상금 $50,000)](https://compete.parsewave.ai/starlight-arena/?ref=dev-event)__
+  - 분류: `온라인`, `무료`, `대회`, `AI`
+  - 주최: Parsewave
+  - 접수: 11. 24(화) ~ 12. 13(일)
 - __[AutoRAG Agent 오픈소스 컨퍼런스 2026](https://luma.com/1j9tw0oj)__
   - 분류: `오프라인(서울 강남구)`, `무료`, `세미나`, `AI`
   - 주최: Markr · 브레인크루
