@@ -304,6 +304,10 @@
   - 분류: `온라인`, `무료`, `세미나`, `AI`
   - 주최: 잇츠맨 · F5
   - 접수: 11. 26(목) ~ 12. 15(화) 14:00
+- __[Seoul iOS Meetup [December 2026]](https://luma.com/pdddatxb)__
+  - 분류: `오프라인(서울 강남구)`, `무료`, `iOS`
+  - 주최: Seoul iOS Meetup
+  - 접수: 12. 02(수) ~ 12. 15(화)
 - __[AAIF Daegu: AI Agent Show & Tell](https://luma.com/3if5rscd)__
   - 분류: `온라인`, `무료`, `모임`, `AI`
   - 주최: Agentic AI Foundation 커뮤니티 · 맞다AI가
