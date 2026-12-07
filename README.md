@@ -1,6 +1,6 @@
 
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
-[![All Contributors](https://img.shields.io/badge/all_contributors-214-orange.svg?style=flat-square)](#contributors-)
+[![All Contributors](https://img.shields.io/badge/all_contributors-215-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 <div align=center>
 
@@ -947,6 +947,7 @@
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/jinnyng"><img src="https://avatars.githubusercontent.com/u/139188214?v=4&size=100" width="100px" height="100px" alt="Park Jin Yeong"/><br /><sub><b>Park Jin Yeong</b></sub></a><br /><a href="https://github.com/brave-people/Dev-Event/commits?author=jinnyng" title="Code">💻</a></td>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/accidentable"><img src="https://avatars.githubusercontent.com/u/112837078?v=4&size=100" width="100px" height="100px" alt="accidentable"/><br /><sub><b>accidentable</b></sub></a><br /><a href="https://github.com/brave-people/Dev-Event/commits?author=accidentable" title="Code">💻</a></td>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/Kiana-Ding"><img src="https://avatars.githubusercontent.com/u/320804801?v=4&size=100" width="100px" height="100px" alt="Kiana-Ding"/><br /><sub><b>Kiana-Ding</b></sub></a><br /><a href="https://github.com/brave-people/Dev-Event/commits?author=Kiana-Ding" title="Code">💻</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/Surendra-4"><img src="https://avatars.githubusercontent.com/u/164613490?v=4&size=100" width="100px" height="100px" alt="Surendra"/><br /><sub><b>Surendra</b></sub></a><br /><a href="https://github.com/brave-people/Dev-Event/commits?author=Surendra-4" title="Code">💻</a></td>
     </tr>
   </tbody>
 </table>
