@@ -107,10 +107,6 @@
   - 분류: `온라인`, `무료`, `대회`, `AI`
   - 주최: 한전KPS
   - 접수: 11. 23(월) ~ 12. 06(일) 23:59
-- __[2026 LangChain Personal Agent Hackathon](https://aifactory.space/ko/competitions/9326)__
-  - 분류: `온라인`, `무료`, `대회`, `AI`
-  - 주최: LangChain KR · AIFactory
-  - 접수: 12. 01(화) 23:17 ~ 12. 06(일) 23:59
 - __[모두콘 2026: Deeper in AI](https://service.modulabs.co.kr/r/moducon-github)__
   - 분류: `오프라인(서울 서대문구)`, `무료`, `세미나`, `AI`
   - 주최: 모두의연구소
@@ -238,7 +234,7 @@
 - __[AutoRAG Agent 오픈소스 컨퍼런스 2026](https://luma.com/1j9tw0oj)__
   - 분류: `오프라인(서울 강남구)`, `무료`, `세미나`, `AI`
   - 주최: Markr · 브레인크루
-  - 일시: 12. 14(월) 12:30 ~ 12. 14(월) 17:40
+  - 일시: 12. 14(월) 12:00 ~ 12. 14(월) 17:40
 - __[AWSKRUG Product Engineering 소모임 (12/14)](https://www.meetup.com/awskrug/events/317669021/)__
   - 분류: `오프라인(서울 강남구)`, `무료`, `모임`, `기술일반`
   - 주최: AWSKRUG
@@ -315,6 +311,10 @@
   - 분류: `온라인`, `무료`, `대회`, `AI`, `블록체인`
   - 주최: 헥토(Hecto)
   - 접수: 10. 26(월) 10:00 ~ 12. 21(월) 10:00
+- __[2026 LangChain Personal Agent Hackathon](https://aifactory.space/ko/competitions/9326)__
+  - 분류: `온라인`, `무료`, `대회`, `AI`
+  - 주최: LangChain KR · AIFactory
+  - 접수: 12. 01(화) 23:17 ~ 12. 21(월) 20:00
 - __[2027 KRAFTON AI FELLOWSHIP PROGRAM](https://aifellowship.krafton.com/)__
   - 분류: `온라인`, `오프라인(서울 강남구)`, `무료`, `교육`, `AI`
   - 주최: 크래프톤(KRAFTON AI)
