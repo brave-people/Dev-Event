@@ -227,6 +227,10 @@
   - 분류: `온라인`, `유료`, `교육`, `AI`
   - 주최: 모두의연구소 (아이펠)
   - 접수: 10. 26(월) ~ 12. 13(일) 23:30
+- __[Starlight Arena: AI 에이전트 레드팀 대회 (총상금 $50,000)](https://compete.parsewave.ai/starlight-arena/?ref=dev-event)__
+  - 분류: `온라인`, `무료`, `대회`, `AI`
+  - 주최: Parsewave
+  - 접수: 11. 24(화) ~ 12. 13(일)
 - __[NEXT GEUMSAN 중부대학교 AI 해커톤 창업 디자인 경진대회](https://docs.google.com/forms/d/e/1FAIpQLSculdM5dSvWcp9zjHInYFtysTGQHDpr-p9CJgKm1xqXNd7CRw/viewform)__
   - 분류: `오프라인(대전)`, `무료`, `대회`, `AI`
   - 주최: 중부대학교 도농복합경제지원센터 (운영: 팀모노리스)
