@@ -67,66 +67,6 @@
 <br />
 
 ## `26년 12월`
-- __[Yellow Korea Meetup #4: AI 에이전트 & 24/7 통합 마켓 커피챗](https://luma.com/yellowkr4)__
-  - 분류: `오프라인(서울 강남구)`, `무료`, `모임`, `블록체인`, `AI`
-  - 주최: Yellow Korea · 코인이지(CoinEasy)
-  - 일시: 12. 05(토) 13:00 ~ 12. 05(토) 15:00
-- __[Dify Studio 서울 워크숍: Dify New Agent로 나만의 AI 에이전트 직접 만들기](https://luma.com/9nt6qguj)__
-  - 분류: `오프라인(서울 강남구)`, `무료`, `세미나`, `AI`
-  - 주최: Dify (LangGenius)
-  - 일시: 12. 05(토) 13:30 ~ 12. 05(토) 17:00
-- __[Hack the Audience 2026: Creator-to-CEO Hackathon](https://extriver.com/event1)__
-  - 분류: `온라인`, `무료`, `대회`, `기술일반`
-  - 주최: Extriver Partners
-  - 접수: 11. 09(월) ~ 12. 05(토) 23:59
-- __[YAPP × goorm 해커톤 2026 (얍커톤)](https://www.yapp.co.kr/hackathon)__
-  - 분류: `오프라인(서울 성동구)`, `무료`, `대회`, `AI`
-  - 주최: YAPP · goorm
-  - 접수: 11. 28(토) 17:00 ~ 12. 05(토) 23:59
-- __[Physical AI Hackathon Korea 2026](https://luma.com/wjdcuwk4)__
-  - 분류: `오프라인(서울)`, `무료`, `대회`, `AI`
-  - 주최: Agora · Rokid
-  - 일시: 12. 06(일) 09:30 ~ 12. 06(일) 17:30
-- __[Microsoft Ignite 2026 Recap :: 전문가와 함께 최신 기술 짚어보기](https://event-us.kr/msmvp/event/139823)__
-  - 분류: `오프라인(서울 종로구)`, `무료`, `세미나`, `AI`
-  - 주최: Microsoft MVP 커뮤니티
-  - 접수: 11. 10(화) 11:00 ~ 12. 06(일) 10:00
-- __[DevFest Seoul 2026](https://event-us.kr/gdgseoul/event/140782)__
-  - 분류: `오프라인(서울 강남구)`, `유료`, `세미나`, `AI`
-  - 주최: GDG Seoul
-  - 접수: 11. 22(일) ~ 12. 06(일) 12:00
-- __[AI와 함께 앱 출시부터 운영·수익화까지! 6주 만에 팀으로 완성하는 프로젝트 [스위프 앱 8기]](https://event-us.kr/swypim/event/140684)__
-  - 분류: `오프라인`, `온라인`, `유료`, `모임`, `AI`
-  - 주최: 스위프 (SWYP)
-  - 접수: 11. 20(금) ~ 12. 06(일) 23:30
-- __[2026 제5회 대국민 K-water AI 경진대회](https://hackathon.imaginationgroup.co.kr/kwater/)__
-  - 분류: `온라인`, `무료`, `대회`, `AI`
-  - 주최: 한국수자원공사(K-water연구원) · 운영 상상력집단
-  - 접수: 11. 20(금) 10:00 ~ 12. 06(일) 23:59
-- __[AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전 (한전KPS)](https://form.naver.com/response/C0grjmTXx4W)__
-  - 분류: `온라인`, `무료`, `대회`, `AI`
-  - 주최: 한전KPS
-  - 접수: 11. 23(월) ~ 12. 06(일) 23:59
-- __[모두콘 2026: Deeper in AI](https://service.modulabs.co.kr/r/moducon-github)__
-  - 분류: `오프라인(서울 서대문구)`, `무료`, `세미나`, `AI`
-  - 주최: 모두의연구소
-  - 접수: 11. 06(금) 20:00 ~ 12. 07(월) 12:00
-- __[Google Cloud Fundamentals: Vertex AI for Machine Learning Practitioners](https://www.megazonesoft.com/gcp-fundamentals_20261208/)__
-  - 분류: `온라인`, `무료`, `세미나`, `AI`, `클라우드`
-  - 주최: 메가존소프트
-  - 접수: 11. 26(목) 13:00 ~ 12. 07(월) 18:00
-- __[우리 회사 AI 에이전트, 도입 전에 직접 만들어보세요 | Agent in a Day](https://event-us.kr/hso/event/138582)__
-  - 분류: `온라인`, `무료`, `세미나`, `AI`
-  - 주최: HSO
-  - 접수: 10. 26(월) ~ 12. 07(월) 23:30
-- __[2026 서울 야간경제 활성화 해커톤 (Dopamine Seoul 24)](https://aifactory.space/ko/competitions/9320)__
-  - 분류: `온라인`, `오프라인(서울 성동구)`, `무료`, `대회`, `기술일반`
-  - 주최: 서울특별시 · 서울창업허브 · 서울경제진흥원(SBA)
-  - 접수: 11. 18(수) 16:00 ~ 12. 07(월) 23:59
-- __[2026 강원 AI 창업아이디어 경진대회](https://sangji-ai-startup-2026.workspace-700806.chatgpt.site/)__
-  - 분류: `오프라인(강원 원주)`, `무료`, `대회`, `AI`
-  - 주최: 상지대학교 앵커사업단 · 상상력집단
-  - 접수: 11. 23(월) ~ 12. 07(월) 23:59
 - __[2027년도 Apple 디벨로퍼 아카데미 6기 일반 전형 모집](https://developeracademy.postech.ac.kr/apply)__
   - 분류: `오프라인(포항)`, `무료`, `교육`, `기술일반`
   - 주최: Apple Developer Academy @ POSTECH
@@ -203,6 +143,10 @@
   - 분류: `온라인`, `오프라인(충남 아산)`, `무료`, `대회`, `기술일반`
   - 주최: 순천향대학교 시스템보안연구실(LISA)
   - 접수: 11. 26(목) ~ 12. 11(금) 23:59
+- __[AI로 만든 내 서비스, 운영은 어떻게 해야할까?](https://monithub.io/news/server-monitoring-webinar-2026-12-12)__
+  - 분류: `온라인`, `무료`, `세미나`, `기술일반`
+  - 주최: Monithub(모닛허브)
+  - 일시: 12. 12(토) 14:00 ~ 12. 12(토) 15:30
 - __[Vibe Coders Jam Session: feat. Base44](https://luma.com/Base44seoul1211)__
   - 분류: `오프라인(서울)`, `무료`, `모임`, `AI`
   - 주최: AI Builders · Base44 · Global Startup Center
@@ -219,6 +163,10 @@
   - 분류: `오프라인(서울 강남구)`, `유료`, `세미나`, `기술일반`
   - 주최: GDG Golang Korea
   - 접수: 11. 10(화) 20:00 ~ 12. 12(토) 20:38
+- __[🌊 After Tech Club: vol 3. 꿈꾸는 메이커가 되었나요?](https://ticketa.co/event/78okq2o8)__
+  - 분류: `오프라인(서울 강남구)`, `유료`, `모임`, `기술일반`
+  - 주최: After Tech Club
+  - 접수: 12. 07(월) 12:00 ~ 12. 13(일) 12:00
 - __[아이펠 AI 리서처 20기 (AI 논문 연구 심화 부트캠프)](https://aiffel.io/airesearcher)__
   - 분류: `온라인`, `유료`, `교육`, `AI`
   - 주최: 모두의연구소 (아이펠)
@@ -231,6 +179,10 @@
   - 분류: `오프라인(대전)`, `무료`, `대회`, `AI`
   - 주최: 중부대학교 도농복합경제지원센터 (운영: 팀모노리스)
   - 접수: 11. 17(화) ~ 12. 13(일) 23:59
+- __[Beaver Dam Community Day : Season Finale](https://event-us.kr/beaverdam/event/141294)__
+  - 분류: `오프라인(서울 강남구)`, `무료`, `모임`, `클라우드`
+  - 주최: Beaver Dam
+  - 접수: 11. 30(월) ~ 12. 13(일) 23:59
 - __[AutoRAG Agent 오픈소스 컨퍼런스 2026](https://luma.com/1j9tw0oj)__
   - 분류: `오프라인(서울 강남구)`, `무료`, `세미나`, `AI`
   - 주최: Markr · 브레인크루
@@ -239,6 +191,10 @@
   - 분류: `오프라인(서울 강남구)`, `무료`, `모임`, `기술일반`
   - 주최: AWSKRUG
   - 일시: 12. 14(월) 19:00 ~ 12. 14(월) 20:30
+- __[「The 우아한 게임 이야기 : Bridge to the Next」 — 글로벌게임허브센터 네트워킹데이](https://event-us.kr/gghcs/event/141592)__
+  - 분류: `오프라인(경기 성남)`, `무료`, `세미나`, `AI`
+  - 주최: 한국콘텐츠진흥원 · 글로벌게임허브센터
+  - 접수: 12. 07(월) 14:00 ~ 12. 14(월) 17:00
 - __[2026 국가시범도시 AI 아이디어·기술 공모전](https://smartcity-ai.kr/)__
   - 분류: `온라인`, `무료`, `대회`, `AI`
   - 주최: 국토교통부 · 스마트도시협회
@@ -291,10 +247,22 @@
   - 분류: `오프라인(서울 강남구)`, `유료`, `모임`, `기술일반`
   - 주최: 루퍼스
   - 접수: 11. 24(화) ~ 12. 18(금) 18:00
+- __[[AI허브 안심존] Hands-On 데이터분석 : 미개방 데이터 체험](https://onoffmix.com/event/354817)__
+  - 분류: `오프라인(경기 성남)`, `무료`, `세미나`, `AI`
+  - 주최: 과학기술정보통신부 · 한국지능정보사회진흥원(NIA) AI허브 안심존
+  - 접수: 12. 07(월) ~ 12. 18(금)
+- __[Codex Community Meetup: Seoul](https://luma.com/fooao3dk)__
+  - 분류: `오프라인(서울)`, `무료`, `모임`, `AI`
+  - 주최: Codex Community Korea
+  - 일시: 12. 19(토) 12:00 ~ 12. 19(토) 16:00
 - __[Codex Community Meetup – Suwon](https://luma.com/d7pj0xzb)__
   - 분류: `오프라인(경기 수원)`, `무료`, `모임`, `AI`
   - 주최: Codex Community
   - 일시: 12. 19(토) 13:00 ~ 12. 19(토) 18:00
+- __[Children in STEM · Online Hackathon](https://www.craftora.tech/hackathons/children-in-stem/)__
+  - 분류: `온라인`, `무료`, `대회`, `기술일반`
+  - 주최: Teen Build (Craftora)
+  - 접수: 12. 05(토) 09:30 ~ 12. 19(토) 09:30
 - __[생성형 AI 레드팀 챌린지 (2026 인공지능 안전주간)](https://selectstar.ai/redteamchallenge/)__
   - 분류: `오프라인(서울 강남구)`, `무료`, `대회`, `AI`
   - 주최: 과학기술정보통신부 · 인공지능안전연구소 · 셀렉트스타
@@ -315,6 +283,10 @@
   - 분류: `온라인`, `무료`, `대회`, `AI`
   - 주최: LangChain KR · AIFactory
   - 접수: 12. 01(화) 23:17 ~ 12. 21(월) 20:00
+- __[AstraFlow 실습 워크숍: 미니 LLM 게이트웨이 만들기](https://luma.com/wqsb0ggx)__
+  - 분류: `오프라인(서울 서초구)`, `무료`, `세미나`, `AI`
+  - 주최: AstraFlow × UCloud Global
+  - 일시: 12. 23(수) 19:00 ~ 12. 23(수) 21:30
 - __[2027 KRAFTON AI FELLOWSHIP PROGRAM](https://aifellowship.krafton.com/)__
   - 분류: `온라인`, `오프라인(서울 강남구)`, `무료`, `교육`, `AI`
   - 주최: 크래프톤(KRAFTON AI)
