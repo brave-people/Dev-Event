@@ -311,6 +311,10 @@
   - 분류: `온라인`, `무료`, `대회`, `AI`
   - 주최: 데이콘(DACON)
   - 접수: 12. 02(수) 10:00 ~ 01. 04(월) 10:00
+- __[HACK:ON 겨울 AI 해커톤](https://hackon.kr/e/629ff289?from=devevent)__
+  - 분류: `오프라인(서울)`, `무료`, `대회`, `AI`
+  - 주최: HACK:ON
+  - 일시: 01. 09(토) 12:30 ~ 01. 09(토) 17:30
 - __[2027 제 2회 Superb AI X BDAI Vision AI Hackathon](https://bdai.co.kr/lectures/contest/18/)__
   - 분류: `온라인`, `오프라인`, `무료`, `대회`, `AI`
   - 주최: Superb AI × BDAI
