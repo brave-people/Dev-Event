@@ -107,6 +107,10 @@
   - 분류: `오프라인(부산)`, `무료`, `모임`, `클라우드`
   - 주최: AWSKRUG · 부산정보산업진흥원(BIPA)
   - 일시: 12. 21(월) 16:00 ~ 12. 21(월) 20:00
+- __[Europe-Asia Quantum Bridge Hackathon 2027](https://bridge.eaq.events/)__
+  - 분류: `온라인`, `오프라인(서울 성동구)`, `무료`, `대회`, `기술일반`
+  - 주최: Beerantum · QKorea · SDT Quantum · HY-IQQ
+  - 접수: 12. 18(금) ~ 12. 21(월) 07:59
 - __[2026 HAI(하이)! - Hecto AI x Wallet Service Challenge](https://daker.ai/public/hackathons/2026-hai-hecto-ai-challenge)__
   - 분류: `온라인`, `무료`, `대회`, `AI`, `블록체인`
   - 주최: 헥토(Hecto)
@@ -171,6 +175,10 @@
   - 분류: `오프라인(서울 마포구)`, `무료`, `대회`, `AI`
   - 주최: HACK:ON
   - 접수: 12. 06(일) ~ 01. 04(월) 23:59
+- __[AICD Global Hackathon 2027: App + Agent (한국 예선)](https://aicommunitydays.ai/hackathon/south-korea)__
+  - 분류: `온라인`, `무료`, `대회`, `AI`
+  - 주최: AI Community Days (AICD)
+  - 접수: 12. 01(화) ~ 01. 06(수) 07:59
 - __[[웨비나] 공격자의 눈으로 다시 보는 보안 환경](https://event-us.kr/xbow/event/142541)__
   - 분류: `온라인`, `무료`, `세미나`, `AI`
   - 주최: XBOW
