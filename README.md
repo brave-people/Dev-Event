@@ -71,70 +71,6 @@
   - 분류: `온라인`, `무료`, `대회`, `AI`
   - 주최: Parsewave
   - 접수: 11. 24(화) ~ 12. 13(일)
-- __[AWSKRUG Product Engineering 소모임 (12/14)](https://www.meetup.com/awskrug/events/317669021/)__
-  - 분류: `오프라인(서울 강남구)`, `무료`, `모임`, `기술일반`
-  - 주최: AWSKRUG
-  - 일시: 12. 14(월) 19:00 ~ 12. 14(월) 20:30
-- __[2026 국가시범도시 AI 아이디어·기술 공모전](https://smartcity-ai.kr/)__
-  - 분류: `온라인`, `무료`, `대회`, `AI`
-  - 주최: 국토교통부 · 스마트도시협회
-  - 접수: 11. 16(월) ~ 12. 14(월) 18:00
-- __[잇츠 스터디 5기 프로젝트 발표회](https://event-us.kr/spacesallim/event/141247)__
-  - 분류: `오프라인(서울 동작구)`, `무료`, `모임`, `AI`
-  - 주최: 서울시여성가족재단 · OpenAI
-  - 접수: 11. 26(목) ~ 12. 14(월) 23:30
-- __[2027 서울대 ANCHOR 소형 자율드론 미션 챌린지](https://forms.gle/vw5qxDLS2HKqjioB6)__
-  - 분류: `오프라인(서울 관악구)`, `무료`, `대회`, `AI`
-  - 주최: 서울대학교 ANCHOR 사업단
-  - 접수: 11. 30(월) ~ 12. 14(월) 23:59
-- __[MUG Seoul DEC 2026 - MongoDB 2026 Highlights](https://luma.com/ftkf0lxh)__
-  - 분류: `오프라인(서울 서초구)`, `무료`, `모임`, `기술일반`, `AI`
-  - 주최: Seoul MongoDB User Group
-  - 일시: 12. 15(화) 19:00 ~ 12. 15(화) 21:30
-- __[Seoul iOS Meetup [December 2026]](https://luma.com/pdddatxb)__
-  - 분류: `오프라인(서울 강남구)`, `무료`, `모임`, `기술일반`
-  - 주최: Seoul iOS Meetup
-  - 일시: 12. 15(화) 18:30 ~ 12. 15(화) 21:30
-- __[[잇츠맨 웨비나] 프론티어 AI 공격의 실체를 목격하라 — PHP2Shell을 포함한 실제 프론티어 AI 공격사례 분석과 대응 전략](https://onoffmix.com/event/354073)__
-  - 분류: `온라인`, `무료`, `세미나`, `AI`
-  - 주최: 잇츠맨 · F5
-  - 접수: 11. 26(목) ~ 12. 15(화) 14:00
-- __[AI로 혼자 게임 만들어 성공하기 : 슬롯바운드 개발자가 공개하는 1인 개발의 모든 것](https://event-us.kr/datanet/event/141619)__
-  - 분류: `오프라인(서울 강남구)`, `유료`, `세미나`, `AI`
-  - 주최: 데브멘토
-  - 접수: 12. 02(수) 20:00 ~ 12. 15(화) 16:00
-- __[「The 우아한 게임 이야기 : Bridge to the Next」 — 글로벌게임허브센터 네트워킹데이](https://event-us.kr/gghcs/event/141592)__
-  - 분류: `오프라인(경기 성남)`, `무료`, `세미나`, `AI`
-  - 주최: 한국콘텐츠진흥원 · 글로벌게임허브센터
-  - 접수: 12. 07(월) 14:00 ~ 12. 15(화) 17:00
-- __[쏟아지는 AI 보안 규제, 어떤 준비가 필요할까요? [AI 보안 가이드라인 무료 웨비나]](https://event-us.kr/selectstar/event/141603)__
-  - 분류: `온라인`, `무료`, `세미나`, `AI`
-  - 주최: 셀렉트스타
-  - 접수: 12. 02(수) 17:00 ~ 12. 15(화) 23:59
-- __[AAIF Daegu: AI Agent Show & Tell](https://luma.com/3if5rscd)__
-  - 분류: `온라인`, `무료`, `모임`, `AI`
-  - 주최: Agentic AI Foundation 커뮤니티 · 맞다AI가
-  - 일시: 12. 16(수) 19:00 ~ 12. 16(수) 20:00
-- __[[잇츠맨 웨비나] [Recap+] AI 혁신을 가속하는 보안 설계 — 안전한 AI 사용부터 AI 애플리케이션 보호까지](https://onoffmix.com/event/354077)__
-  - 분류: `온라인`, `무료`, `세미나`, `AI`
-  - 주최: 잇츠맨 · 팔로알토 네트웍스
-  - 접수: 11. 26(목) ~ 12. 16(수) 14:00
-- __[Dot4 연말 밋업](https://ticketa.co/event/gywvs0df)__
-  - 분류: `오프라인(서울 강남구)`, `무료`, `모임`, `기술일반`
-  - 주최: Dot4
-  - 접수: 12. 02(수) 09:00 ~ 12. 17(목) 13:30
-- __[[잇츠맨 웨비나] PostgreSQL for the Enterprise — 안정성, 관리, 기술지원을 어떻게 확보할 것인가?](https://onoffmix.com/event/353825)__
-  - 분류: `온라인`, `무료`, `세미나`, `기술일반`
-  - 주최: 잇츠맨 · 인젠트
-  - 접수: 11. 23(월) ~ 12. 17(목) 14:00
-- __[[무료 세미나] AI 코딩에 개발자의 설계와 검증 더하기 : 프로덕트의 의도부터 코드의 품질까지](https://fastcampus.co.kr/event_online_agentcoding11)__
-  - 분류: `온라인`, `무료`, `세미나`, `AI`
-  - 주최: 패스트캠퍼스
-  - 접수: 12. 08(화) 12:00 ~ 12. 17(목) 17:00
-- __[AWSKRUG 데브옵스 #DevOps 소모임 26번째 밋업 - re:Invent reCap (12월 22일)](https://www.meetup.com/awskrug/events/317743552/)__
-  - 분류: `오프라인(서울 강남구)`, `유료`, `모임`, `클라우드`
-  - 주최: AWSKRUG
-  - 접수: 12. 11(금) ~ 12. 17(목)
 - __[[LOOP:CLUB] IT 현직자의 연말 네트워킹 파티](https://event-us.kr/loopers/event/141098)__
   - 분류: `오프라인(서울 강남구)`, `유료`, `모임`, `기술일반`
   - 주최: 루퍼스
@@ -199,6 +135,10 @@
   - 분류: `온라인`, `오프라인(서울 강남구)`, `무료`, `교육`, `AI`
   - 주최: 크래프톤(KRAFTON AI)
   - 접수: 12. 02(수) 10:00 ~ 12. 27(일) 11:59
+- __[[오픈세미나] Rust가 주목 받는 이유와 AI 비서 서비스의 작동 구조 뜯어보기](https://event-us.kr/fastcampus3t/event/142454)__
+  - 분류: `온라인`, `무료`, `세미나`, `AI`
+  - 주최: 패스트캠퍼스
+  - 접수: 12. 16(수) ~ 12. 29(화) 17:00
 - __[성균관대학교 AI캠퍼스 임베디드 & 온디바이스 AI 개발 전문가 양성과정 (100% 국비지원)](https://skku-on.vercel.app/)__
   - 분류: `오프라인(경기 성남)`, `무료`, `교육`, `AI`
   - 주최: 성균관대학교 AI캠퍼스
@@ -231,6 +171,10 @@
   - 분류: `오프라인(서울 마포구)`, `무료`, `대회`, `AI`
   - 주최: HACK:ON
   - 접수: 12. 06(일) ~ 01. 04(월) 23:59
+- __[[웨비나] 공격자의 눈으로 다시 보는 보안 환경](https://event-us.kr/xbow/event/142541)__
+  - 분류: `온라인`, `무료`, `세미나`, `AI`
+  - 주최: XBOW
+  - 접수: 12. 17(목) 13:00 ~ 01. 07(목) 14:00
 - __[[Track 1] AI Co-Scientist Challenge Korea 2027 (AI 연구동료 경진대회)](https://aifactory.space/ko/competitions/9332)__
   - 분류: `온라인`, `무료`, `대회`, `AI`
   - 주최: 과학기술정보통신부
@@ -239,10 +183,22 @@
   - 분류: `온라인`, `무료`, `대회`, `AI`
   - 주최: 과학기술정보통신부
   - 접수: 12. 11(금) 13:00 ~ 01. 07(목) 18:00
+- __[DEEPX NPU Physical AI Challenge 2027 : Make It Real](https://challenge.deepx.ai/)__
+  - 분류: `온라인`, `무료`, `대회`, `AI`
+  - 주최: 딥엑스 · 한국AI반도체팹리스산업협회 · 서울대학교 AI반도체대학원사업단
+  - 접수: 12. 28(월) ~ 01. 08(금) 18:00
 - __[2027 제 2회 Superb AI X BDAI Vision AI Hackathon](https://bdai.co.kr/lectures/contest/18/)__
   - 분류: `온라인`, `오프라인`, `무료`, `대회`, `AI`
   - 주최: Superb AI × BDAI
   - 접수: 11. 16(월) ~ 01. 10(일)
+- __[GenRank.com 개발·영상 공모전 2027 (총상금 1,000만원)](https://www.genrank.com/ko-kr/contest)__
+  - 분류: `온라인`, `무료`, `대회`, `AI`
+  - 주최: 어크로스 (GenRank.com)
+  - 접수: 12. 21(월) ~ 01. 11(월) 23:59
+- __[[JetBrains 웨비나] Air Governance로 에이전틱 개발을 확장하는 법](https://event-us.kr/tangunsoft/event/142438)__
+  - 분류: `온라인`, `무료`, `세미나`, `AI`
+  - 주최: JetBrains / 단군소프트
+  - 접수: 12. 15(화) 17:30 ~ 01. 12(화) 15:00
 - __[Apple 디벨로퍼 아카데미 - 세미나: 파운데이션 지원 시작하기](https://developeracademy.postech.ac.kr/event/foundation-seminar-jan13)__
   - 분류: `온라인`, `무료`, `세미나`, `기술일반`
   - 주최: Apple Developer Academy @ POSTECH
@@ -251,14 +207,30 @@
   - 분류: `오프라인(서울)`, `유료`, `모임`, `기술일반`
   - 주최: UNZIP
   - 접수: 12. 10(목) ~ 01. 14(목)
+- __[n8n Asia Tour: Seoul Community Event · Meet the n8n Team](https://luma.com/n8n-8u7a)__
+  - 분류: `오프라인(서울 서초구)`, `무료`, `모임`, `AI`
+  - 주최: n8n 서울 앰배서더 · 데이터팝콘
+  - 일시: 01. 18(월) 18:00 ~ 01. 18(월) 21:00
 - __[Apple 디벨로퍼 아카데미 — 2027년도 모두에게 열려있는 파운데이션 1기 모집](https://developeracademy.postech.ac.kr/apply)__
   - 분류: `오프라인(포항)`, `무료`, `교육`, `기술일반`
   - 주최: Apple Developer Academy @ POSTECH
   - 접수: 12. 09(수) 13:00 ~ 01. 22(금) 14:00
+- __[제1회 키움증권 AI 트레이딩 에이전트 해커톤](https://openapi.kiwoom.com/m/hackathon/hackathonIntro)__
+  - 분류: `온라인`, `무료`, `대회`, `AI`
+  - 주최: 키움증권
+  - 접수: 12. 17(목) ~ 01. 22(금)
+- __[제23회 투빅스(TOBIG's) 컨퍼런스](https://event-us.kr/tobigs/event/140345)__
+  - 분류: `오프라인(서울 강남구)`, `무료`, `세미나`, `AI`
+  - 주최: 투빅스(TOBIG's)
+  - 접수: 11. 23(월) 12:00 ~ 01. 29(금) 17:00
 - __[Speed Demon II: Golden Gate Grand Prix — 느린 언어 최적화 온라인 해커톤](https://speeddemon.dev/2027/kr/)__
   - 분류: `온라인`, `무료`, `대회`, `기술일반`
   - 주최: Hackathon Raptors
   - 접수: 12. 14(월) ~ 01. 29(금) 23:59
+- __[GGJ27 HACK:ON Online (글로벌 게임잼 2027 온라인)](https://hackon.kr/e/a197e855)__
+  - 분류: `온라인`, `무료`, `대회`, `기술일반`
+  - 주최: HACK:ON
+  - 일시: 01. 29(금) 19:00 ~ 01. 31(일)
 - __[첫선 — 제1회 AI 창작·메이커 등단전](https://silsokplus.com/expo?ref=devevent)__
   - 분류: `온라인`, `무료`, `대회`, `AI`
   - 주최: 실속플러스 · 첫선 운영팀
@@ -267,6 +239,10 @@
 <br />
 
 ## `27년 03월`
+- __[2027 Microchip University Live-Busan](https://event-us.kr/98pd3oyd/event/140673)__
+  - 분류: `오프라인(부산)`, `유료`, `교육`, `기술일반`
+  - 주최: Microchip Technology
+  - 접수: 01. 04(월) ~ 03. 02(화) 22:00
 - __[Seoul Physical AI & Robotics Conference 2027](https://event-us.kr/hacklabrobotics/event/141768)__
   - 분류: `오프라인(서울 성동구)`, `유료`, `세미나`, `AI`
   - 주최: HackLab
